@@ -1,8 +1,8 @@
 class Makeroom < Formula
   desc "See what is filling your Mac, and clear what is safe to clear"
   homepage "https://github.com/sillanaresh/makeroom"
-  url "https://registry.npmjs.org/makeroom/-/makeroom-0.3.2.tgz"
-  sha256 "4cd0c42d1338435533e44924c2ccbde88738a639e3f81693ba432be5ee9fe9da"
+  url "https://registry.npmjs.org/makeroom/-/makeroom-0.3.3.tgz"
+  sha256 "009d5247916c80047b9fb6fc1a40d1d7c243632d91faff2f07432053e3fe1064"
   license "MIT"
 
   depends_on :macos
