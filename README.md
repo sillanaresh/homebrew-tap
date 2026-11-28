@@ -1,6 +1,6 @@
 # Homebrew tap for makeroom
 
-makeroom shows you what is filling your Mac and clears what is safe to clear. See [the makeroom repository](https://github.com/sillanaresh/space-cleanup).
+makeroom shows you what is filling your Mac and clears what is safe to clear. See [the makeroom repository](https://github.com/sillanaresh/makeroom).
 
 Install it with one command:
 
